@@ -23,12 +23,7 @@ def edit(file, text):
 
 def generatedesktop(filename, appname, _exec, icon, cat):
     create(filename, "desktop")
-    write(f"{filename}.desktop", "[Desktop Entry]\n")
-    edit(f"{filename}.desktop", f"Name={appname}\n")
-    edit(f"{filename}.desktop", f"Exec={_exec}\n")
-    edit(f"{filename}.desktop", f"Type=Application\n")
-    edit(f"{filename}.desktop", f"Icon={icon}\n")
-    edit(f"{filename}.desktop", f"Categories={cat}\n")
+    write(f"{filename}.desktop", f"[Desktop Entry]\nName={appname}\nExec={_exec}\nType=Application\nIcon={icon}\nCategories={cat}\n")
 
 def main():
     fn=input("desktop file name(without .desktop): ")
